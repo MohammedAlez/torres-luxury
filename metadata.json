@@ -1,0 +1,6 @@
+{
+  "name": "TORRES LUXURY",
+  "description": "High-end minimalist Algerian fashion boutique based in Dely Brahim, Algiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
